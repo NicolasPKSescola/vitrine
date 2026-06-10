@@ -64,7 +64,7 @@ body{
     flex-direction: column;
     gap: 20px;
     transition: transform 250ms ease;
-    height: 360px;
+    height: 400px;
 }
 
 .personagem:hover{
@@ -77,7 +77,7 @@ body{
     border: 3px solid var(--laranja);
     object-fit: cover;
     width: 100%;
-    height: 160px;
+    height: 200px;
     border-radius: 12px;
 }
 

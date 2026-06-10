@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --fundoCinema:#0b0b0d; /* escuro estilo cinema */
+    --cinzaGeek:#1e1e24; /*Cinza escuro geek */
+    --laranja:#ff2200; /* laranja padrão de quadrinhos */
+    --destaque:#ffcc00; /* para mudar de cor  */
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--fundoCinema);
+    color: antiquewhite;
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    background-color: rgba(30, 30, 36, 0.5);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px var(--laranja);
+    z-index: 100;
+    transition: 250ms;
+}
+
+.menu:hover{
+    box-shadow: 0px 4px 10px var(--destaque);
+}
+
+.link{
+    font-family: "Bangers", cursive;
+    text-decoration: none;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    color: antiquewhite;
+}
+
+.link:hover{
+    color: var(--destaque);
+}
+
+.vitrine{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    padding: 60px;
+    margin: 0 auto;
+}
+
+.personagem{
+    border: 3px solid var(--laranja);
+    border-radius: 12px;
+    padding: 25px;
+    font-family: "Roboto", system-ui;
+    background-color: var(--cinzaGeek);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: transform 250ms ease;
+    height: 360px;
+}
+
+.personagem:hover{
+    transform: translateY(-8px);
+    border-color: var(--destaque);
+    box-shadow: 0px 12px 25px rgba(255, 69, 0, 0.5);
+}
+
+.foto{
+    border: 3px solid var(--laranja);
+    object-fit: cover;
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+}
+
+.personagem:hover .foto{
+    border-color: var(--destaque);
+}
+
+.titulo{
+    font-family: "Bangers", cursive;
+    letter-spacing: 2.5px;
+    text-align: center;
+    color: var(--laranja);
+    font-size: 2rem;
+    line-height: 1.4rem;
+}
+
+.personagem:hover .titulo{
+    color: var(--destaque);
+}
+
+.btn{
+    background-color: var(--laranja);
+    font-family: "Bangers", cursive;
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 10px;
+    transition: 250ms;
+}
+
+.btn:hover{
+    background-color: var(--destaque);
+    color: black;
+}
